@@ -5,13 +5,13 @@
 
 ## 🌷 Giới thiệu bản thân
 
-Tôi sinh viên năm 4 ngành **Marketing** tại **Trường Đại học Thủ Dầu Một**. Tôi luôn chủ động học hỏi và có tinh thần trách nhiệm cao. Là một người yêu thích lĩnh vực Marketing, tôi sẵn sàng tiếp nhận thử thách, phát triển kỹ năng chuyên môn và mong muốn đóng góp những giá trị thiết thực cho doanh nghiệp.
+Tôi sinh viên năm 4 ngành Marketing tại Trường Đại học Thủ Dầu Một. Tôi luôn chủ động học hỏi và có tinh thần trách nhiệm cao. Là một người yêu thích lĩnh vực Marketing, tôi sẵn sàng tiếp nhận thử thách, phát triển kỹ năng chuyên môn và mong muốn đóng góp những giá trị thiết thực cho doanh nghiệp.
 
 
 
 ## 🎯 Định hướng nghề nghiệp
 
-- Phát triển sự nghiệp bền vững trong lĩnh vực **Marketing**.
+- Phát triển sự nghiệp bền vững trong lĩnh vực Marketing.
 - Tích lũy kinh nghiệm thực tế trong việc xây dựng và triển khai các chiến dịch truyền thông.
 - Hướng đến trở thành một người có tư duy sáng tạo và khả năng triển khai nội dung hiệu quả.
 
@@ -39,28 +39,28 @@ Tôi sinh viên năm 4 ngành **Marketing** tại **Trường Đại học Thủ
 * **Lĩnh vực:** Quản trị thương hiệu & Khởi nghiệp
 * **Thời gian:** Tháng 11/2026
 * **Mô tả & Thành tựu:**
-  * Nghiên cứu định vị, xây dựng bộ nhận diện thị giác (logo, màu sắc, ấn phẩm) và thông điệp cốt lõi cho hai mô hình F&B: đồ ăn vặt lành mạnh **LB'Food** và quán ăn bình dân **Quán Cơm Bình An**.
+  * Nghiên cứu định vị, xây dựng bộ nhận diện thị giác (logo, màu sắc, ấn phẩm) và thông điệp cốt lõi cho hai mô hình F&B: đồ ăn vặt lành mạnh LB'Food và quán ăn bình dân Quán Cơm Bình An.
   * Hoạch định lộ trình ra mắt thị trường và kế hoạch truyền thông tiếp cận khách hàng mục tiêu trong giai đoạn đầu khởi nghiệp.
 
 ### 3. Lập Chiến Dịch Quan Hệ Công Chúng Cho Thương Hiệu CP Việt Nam
 * **Lĩnh vực:** Quan hệ công chúng
 * **Thời gian:** Tháng 11/2026
 * **Mô tả & Thành tựu:**
-  * Xây dựng chiến dịch truyền thông nâng cao niềm tin người tiêu dùng xoay quanh tiêu chuẩn truy xuất nguồn gốc **3F (Feed – Farm – Food)**.
+  * Xây dựng chiến dịch truyền thông nâng cao niềm tin người tiêu dùng xoay quanh tiêu chuẩn truy xuất nguồn gốc 3F (Feed – Farm – Food).
   * Trực tiếp biên tập thông cáo báo chí, thiết kế kịch bản sự kiện tham quan thực tế (*Open-house site visit*) và lên ý tưởng chuỗi video ngắn 60 giây trên nền tảng số.
 
 ### 4. Phân tích Thị trường Xuất khẩu & Biến động Giá Dệt may Việt Nam sang Hoa Kỳ
 * **Lĩnh vực:** Quản trị kinh doanh quốc tế
 * **Thời gian:** Tháng 5/2026
 * **Mô tả & Thành tựu:**
-  * Thu thập, tổng hợp dữ liệu kim ngạch và phân tích biến động giá xuất khẩu ngành dệt may Việt Nam tại thị trường Hoa Kỳ trong giai đoạn **2023–2025**.
+  * Thu thập, tổng hợp dữ liệu kim ngạch và phân tích biến động giá xuất khẩu ngành dệt may Việt Nam tại thị trường Hoa Kỳ trong giai đoạn 2023–2025.
   * Đánh giá các yếu tố vĩ mô, rào cản thương mại và xu hướng tiêu dùng tác động đến năng lực cạnh tranh của doanh nghiệp xuất khẩu.
 
 ### 5. Tổ chức Chiến dịch Môi trường "Sống Xanh Mỗi Ngày" tại Đại học Thủ Dầu Một
 * **Lĩnh vực:** Tổ chức sự kiện
 * **Thời gian:** Tháng 3/2026
 * **Mô tả & Thành tựu:**
-  * Lên kế hoạch, điều phối nhân sự và triển khai gian hàng **"Trạm Xanh"** trong khuôn viên trường với mô hình đổi rác thải tái chế.
+  * Lên kế hoạch, điều phối nhân sự và triển khai gian hàng "Trạm Xanh" trong khuôn viên trường với mô hình đổi rác thải tái chế.
   * Thực hiện truyền thông trước, trong và sau sự kiện, lan tỏa thói quen phân loại rác tại nguồn.
 
 
