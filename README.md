@@ -1,9 +1,6 @@
 # Portfolio
 # 👋 Xin chào! Tôi là Khánh Vi
-
 <img width="1707" height="2560" alt="image" src="https://github.com/user-attachments/assets/7b4e8458-90a2-4358-b02b-e2e7fbd4ec87" />
-
-
 ## 🌷 Giới thiệu bản thân
 
 Tôi sinh viên năm 4 ngành Marketing tại Trường Đại học Thủ Dầu Một. Tôi luôn chủ động học hỏi và có tinh thần trách nhiệm cao. Là một người yêu thích lĩnh vực Marketing, tôi sẵn sàng tiếp nhận thử thách, phát triển kỹ năng chuyên môn và mong muốn đóng góp những giá trị thiết thực cho doanh nghiệp.
