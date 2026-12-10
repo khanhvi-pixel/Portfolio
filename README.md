@@ -1,13 +1,13 @@
 # Portfolio
 # 👋 Xin chào! Tôi là Khánh Vi
 
----
+
 
 ## 🌷 Giới thiệu bản thân
 
 Tôi sinh viên năm 4 ngành **Marketing** tại **Trường Đại học Thủ Dầu Một**. Tôi luôn chủ động học hỏi và có tinh thần trách nhiệm cao. Là một người yêu thích lĩnh vực Marketing, tôi sẵn sàng tiếp nhận thử thách, phát triển kỹ năng chuyên môn và mong muốn đóng góp những giá trị thiết thực cho doanh nghiệp.
 
----
+
 
 ## 🎯 Định hướng nghề nghiệp
 
@@ -15,7 +15,7 @@ Tôi sinh viên năm 4 ngành **Marketing** tại **Trường Đại học Thủ
 - Tích lũy kinh nghiệm thực tế trong việc xây dựng và triển khai các chiến dịch truyền thông.
 - Hướng đến trở thành một người có tư duy sáng tạo và khả năng triển khai nội dung hiệu quả.
 
----
+
 
 ## 💻 Kỹ năng
 
@@ -24,7 +24,7 @@ Tôi sinh viên năm 4 ngành **Marketing** tại **Trường Đại học Thủ
 - **Chỉnh sửa video:** Sử dụng CapCut để dựng và chỉnh sửa các video ngắn cơ bản.
 - **Tin học văn phòng:** Sử dụng thành thạo cơ bản bộ công cụ Word, Excel và PowerPoint.
 
----
+
 
 ## 📂 Dự án học tập tiêu biểu
 
@@ -63,14 +63,14 @@ Tôi sinh viên năm 4 ngành **Marketing** tại **Trường Đại học Thủ
   * Lên kế hoạch, điều phối nhân sự và triển khai gian hàng **"Trạm Xanh"** trong khuôn viên trường với mô hình đổi rác thải tái chế.
   * Thực hiện truyền thông trước, trong và sau sự kiện, lan tỏa thói quen phân loại rác tại nguồn.
 
----
+
 
 ## 📜 Chứng chỉ
 
 - **HSK 3** — Chứng chỉ năng lực tiếng Trung.
 - **MOS** — Chứng chỉ tin học văn phòng.
 
----
+
 
 ## ✨ Giá trị bản thân
 
@@ -78,7 +78,7 @@ Tôi sinh viên năm 4 ngành **Marketing** tại **Trường Đại học Thủ
 
 Tôi tin rằng mỗi trải nghiệm đều là cơ hội để phát triển. Tôi luôn sẵn sàng tiếp nhận kiến thức mới, lắng nghe góp ý và biến ý tưởng thành những sản phẩm có giá trị.
 
----
+
 
 ## 📩 Liên hệ
 
@@ -86,6 +86,6 @@ Tôi tin rằng mỗi trải nghiệm đều là cơ hội để phát triển. 
 - **Email:** [v.khanhvi2005@gmail.com](mailto:v.khanhvi2005@gmail.com)
 - **Số điện thoại:** 0846456298
 
----
+
 
 *Cảm ơn bạn đã ghé thăm hồ sơ cá nhân của tôi!* 💗
