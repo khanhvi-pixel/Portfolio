@@ -1,6 +1,7 @@
 # Portfolio
 # 👋 Xin chào! Tôi là Khánh Vi
 
+<img width="1707" height="2560" alt="image" src="https://github.com/user-attachments/assets/7b4e8458-90a2-4358-b02b-e2e7fbd4ec87" />
 
 
 ## 🌷 Giới thiệu bản thân
