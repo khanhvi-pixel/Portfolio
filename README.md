@@ -27,7 +27,7 @@ Tôi sinh viên năm 4 ngành Marketing tại Trường Đại học Thủ Dầu
 - **Sản xuất nội dung số:** Viết nội dung bài đăng cho Facebook, TikTok và các nền tảng mạng xã hội.
 - **Chỉnh sửa video:** Sử dụng CapCut để dựng và chỉnh sửa các video ngắn cơ bản.
 - **Tin học văn phòng:** Sử dụng thành thạo cơ bản bộ công cụ Word, Excel và PowerPoint.
-
+- **Sử dụng máy ảnh:** Sử dụng máy ảnh chụp hình, quay video cơ bản
 
 
 ## 📂 Dự án học tập tiêu biểu
@@ -66,6 +66,21 @@ Tôi sinh viên năm 4 ngành Marketing tại Trường Đại học Thủ Dầu
 * **Mô tả & Thành tựu:**
   * Lên kế hoạch, điều phối nhân sự và triển khai gian hàng "Trạm Xanh" trong khuôn viên trường với mô hình đổi rác thải tái chế.
   * Thực hiện truyền thông trước, trong và sau sự kiện, lan tỏa thói quen phân loại rác tại nguồn.
+
+### 6. Nhiếp ảnh Sản phẩm và mẫu người 
+* **Lĩnh vực:** Nhiếp ảnh
+* **Thời gian:** Tháng 3/2026
+* **Mô tả & Thành tựu:**
+  * Lên ý tưởng, chuẩn bị đạo cụ và chụp sản phẩm.
+  * Chỉ đạo tạo dáng, chọn góc máy và điều phối ánh sáng để truyền tải thần thái và câu chuyện của nhân vật.
+  * Làm mẫu phối hợp cùng đội ngũ nhiếp ảnh, stylist để thể hiện đa dạng phong cách.
+* **Thành quả:**
+* <img width="1131" height="1696" alt="image" src="https://github.com/user-attachments/assets/d883270d-b215-4730-9131-098e3e3c55df" />
+
+<img width="1365" height="2047" alt="image" src="https://github.com/user-attachments/assets/b629b22b-1125-4c23-a151-91a783922819" />
+
+<img width="1574" height="2360" alt="image" src="https://github.com/user-attachments/assets/b39ca307-16ff-49c8-bb59-c58010618195" />
+
 
 
 
