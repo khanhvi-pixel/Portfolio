@@ -11,6 +11,10 @@
 
 Tôi sinh viên năm 4 ngành Marketing tại Trường Đại học Thủ Dầu Một. Tôi luôn chủ động học hỏi và có tinh thần trách nhiệm cao. Là một người yêu thích lĩnh vực Marketing, tôi sẵn sàng tiếp nhận thử thách, phát triển kỹ năng chuyên môn và mong muốn đóng góp những giá trị thiết thực cho doanh nghiệp.
 
+<img width="1131" height="1696" alt="image" src="https://github.com/user-attachments/assets/dab85044-c651-4604-892a-04c9458d7ab2" />
+<img width="1365" height="2047" alt="image" src="https://github.com/user-attachments/assets/43a5065d-bd1e-4cf2-b803-65f123060a2b" />
+
+<img width="1574" height="2360" alt="image" src="https://github.com/user-attachments/assets/c97346d6-3eb3-4bf6-b884-b8354c979896" />
 
 
 ## 🎯 Định hướng nghề nghiệp
