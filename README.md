@@ -33,7 +33,7 @@ Tôi sinh viên năm 4 ngành **Marketing** tại **Trường Đại học Thủ
 * **Thời gian:** Tháng 11/2026
 * **Mô tả & Thành tựu:**
   * Thực hiện 3 đợt quan sát thực địa và đánh giá trải nghiệm khách hàng trực tiếp tại cửa hàng SOBE Tea & KAFE.
-  * Phân tích các điểm nghẽn trong khâu phục vụ hiện tại (`AS-IS`) và đề xuất bộ Quy trình Vận hành Tiêu chuẩn mới (`TO-BE SOPs`) giúp rút ngắn thời gian chờ đợi và đồng bộ chất lượng dịch vụ.
+  * Phân tích các điểm nghẽn trong khâu phục vụ hiện tại và đề xuất bộ Quy trình Vận hành Tiêu chuẩn mới (`TO-BE SOPs`) giúp rút ngắn thời gian chờ đợi và đồng bộ chất lượng dịch vụ.
 
 ### 2. Xây dựng Chiến lược Thương hiệu & Kế hoạch Ra mắt LB'Food và Quán Cơm Bình An
 * **Lĩnh vực:** Quản trị thương hiệu & Khởi nghiệp
