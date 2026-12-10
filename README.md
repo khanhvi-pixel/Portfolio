@@ -4,6 +4,7 @@
 🌷 Giới thiệu bản thân
 
 Xin chào! Tôi là Khánh Vi, là sinh viên năm 4 ngành Marketing tại Trường Đại học Thủ Dầu Một. Tôi luôn chủ động học hỏi, có tinh thần trách nhiệm. Là một người yêu thích lĩnh vực Marketing tôi sẵn sàng tiếp nhận thử thách, phát triển kỹ năng chuyên môn và mong muốn đóng góp những giá trị thiết thực cho doanh nghiệp.
+
 🎯 Định hướng nghề nghiệp
 
 -   Phát triển trong lĩnh vực Marketing.
@@ -17,6 +18,7 @@ Xin chào! Tôi là Khánh Vi, là sinh viên năm 4 ngành Marketing tại Trư
 •	Sử dụng CapCut để chỉnh sửa video ngắn cơ bản.
 •	Viết nội dung bài đăng Facebook, TikTok và các nền tảng mạng xã hội.
 •	Sử dụng Word, Excel và PowerPoint cơ bản.
+
 📂 Dự án học tập tiêu biểu
 
 DỰ ÁN 1: Đánh giá Chất lượng Dịch vụ & Tối ưu Quy trình Vận hành SOBE Tea & KAFE (Quản trị chất lượng dịch vụ)
@@ -44,6 +46,7 @@ DỰ ÁN 5: Tổ chức Chiến dịch Môi trường "Sống Xanh Mỗi Ngày" 
 •	Mô tả & Thành tựu:
 o	Lên kế hoạch, điều phối nhân sự và triển khai gian hàng "Trạm Xanh" trong khuôn viên trường với mô hình đổi rác thải tái chế.
 o	Thực hiện truyền thông trước, trong và sau sự kiện, lan tỏa thói quen phân loại rác tại nguồn.
+
 📜 Chứng chỉ
 
 -   HSK 3 -- Chứng chỉ năng lực tiếng Trung.
