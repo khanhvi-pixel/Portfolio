@@ -128,6 +128,7 @@ Tôi luôn chủ động học hỏi và có tinh thần trách nhiệm cao tron
  <img width="249" height="374" alt="image" src="https://github.com/user-attachments/assets/fefdd17f-26d7-4ae8-94f3-7cf67e30e893" />
 <img width="268" height="401" alt="image" src="https://github.com/user-attachments/assets/ff64a289-7b51-482b-b82f-33d322482028" />
 <img width="255" height="383" alt="image" src="https://github.com/user-attachments/assets/4802180e-a30f-492d-b34e-765d92a68b3a" />
+
  *	Mẫu người:
 <img width="241" height="362" alt="image" src="https://github.com/user-attachments/assets/10c00db9-09a1-4d11-ac4f-1665ebc5a53c" />
 <img width="265" height="398" alt="image" src="https://github.com/user-attachments/assets/63c0be83-308a-45af-bc95-0ff2ab34b597" />
