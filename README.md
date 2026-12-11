@@ -1,7 +1,8 @@
 # Portfolio
 # 👋 Xin chào! Tôi là Khánh Vi
 
-![alt text](image.png)
+<img width="507" height="692" alt="image" src="https://github.com/user-attachments/assets/01edae25-d685-4fb5-bb67-15768a2a2087" />
+
 
 ---
 
@@ -42,12 +43,13 @@ Tôi luôn chủ động học hỏi và có tinh thần trách nhiệm cao tron
 
 ### 2. PG – Nhân viên giới thiệu sản phẩm
 
-![alt text](image-1.png)
-![alt text](image-2.png)
-![alt text](image-3.png)
-![alt text](image-4.png)
-![alt text](image-5.png)
-![alt text](image-6.png)
+<img width="302" height="296" alt="image" src="https://github.com/user-attachments/assets/59eda57d-6dcf-46fb-a8dc-c2f59e028003" />
+<img width="295" height="295" alt="image" src="https://github.com/user-attachments/assets/a6536da7-655c-4946-83bf-8f459f5f134a" />
+<img width="299" height="299" alt="image" src="https://github.com/user-attachments/assets/86be9493-637c-45a0-8edb-f21f6f5141b6" />
+<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/c8257a33-0d57-4ff1-aa40-2591c2f742e7" />
+<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/e5b5aa68-a650-4197-8fcf-c709b126b850" />
+<img width="299" height="300" alt="image" src="https://github.com/user-attachments/assets/dac4217d-c5fb-4749-93e7-4b5e67309647" />
+
 
 * **Công việc đảm nhận:**
   * Giới thiệu sản phẩm và các chương trình khuyến mãi đến khách hàng tại điểm bán.
@@ -58,8 +60,9 @@ Tôi luôn chủ động học hỏi và có tinh thần trách nhiệm cao tron
 
 ### 3. Freelance Advertising Model (Người mẫu quảng cáo tự do)
 
-![alt text](image-7.png)
-![alt text](image-8.png)
+<img width="289" height="378" alt="image" src="https://github.com/user-attachments/assets/1918ad83-9095-4afc-87bd-84aa9c550861" />
+<img width="309" height="377" alt="image" src="https://github.com/user-attachments/assets/6ebaefca-9fa9-4140-ab05-795551e0d839" />
+
 
 * **Thương hiệu hợp tác:** Trung Tâm Ngoại Ngữ Hán Việt - XGO
 * **Công việc thực hiện:**
@@ -105,19 +108,31 @@ Tôi luôn chủ động học hỏi và có tinh thần trách nhiệm cao tron
 ### 📌 Dự án 6: Nhiếp ảnh Sản phẩm và Mẫu người
 * **Môn học:** Nhiếp ảnh | **Thời gian:** Tháng 3/2026
 * **Mô tả & Thành tựu:**
-  * Lên ý tưởng concept, chuẩn bị đạo cụ và trực tiếp chụp ảnh sản phẩm thương mại *(Mỹ phẩm Vacosi, Simple)*.
+  * Lên ý tưởng concept, chuẩn bị đạo cụ và trực tiếp chụp ảnh sản phẩm thương mại.
   * Chỉ đạo tạo dáng, chọn góc máy và điều phối ánh sáng để truyền tải thần thái và câu chuyện của nhân vật.
-  * Tham gia làm mẫu ảnh phối hợp cùng nhóm sinh viên nhiếp ảnh, stylist để thể hiện đa dạng phong cách *(Năng động học đường, Áo dài truyền thống)*.
+  * Tham gia làm mẫu ảnh phối hợp cùng nhóm sinh viên nhiếp ảnh, stylist để thể hiện đa dạng phong cách.
 
 #### 🖼️ Bảng tổng hợp thành quả nhiếp ảnh:
 
-| STT | Vai trò: Làm mẫu ảnh | Sản phẩm chụp: Mẫu sản phẩm | Sản phẩm chụp: Mẫu người |
-| :---: | :---: | :---: | :---: |
-| **1** | ![alt text](image-9.png) | ![alt text](image-10.png) | ![alt text](image-11.png) |
-| **2** | ![alt text](image-12.png) | ![alt text](image-13.png) | ![alt text](image-14.png) |
-| **3** | ![alt text](image-15.png) | ![alt text](image-16.png) | ![alt text](image-17.png) |
+* **Kết quả:**
+ * Làm mẫu:
+<img width="236" height="353" alt="image" src="https://github.com/user-attachments/assets/bf0efe96-d04e-40e4-924a-c33ed38203ea" />
+<img width="241" height="361" alt="image" src="https://github.com/user-attachments/assets/4526c208-2ce2-4bb6-8e73-f1721dbfe297" />
+<img width="239" height="358" alt="image" src="https://github.com/user-attachments/assets/b16b9d12-2304-4de0-807e-555e1c62b557" />
+<img width="238" height="357" alt="image" src="https://github.com/user-attachments/assets/0e395837-1dfc-4e65-9cc5-f13ea9c04510" />
+<img width="239" height="359" alt="image" src="https://github.com/user-attachments/assets/55f4a63e-3d4d-4df8-bfa3-ecf5911fe985" />
+<img width="241" height="362" alt="image" src="https://github.com/user-attachments/assets/862f2c7d-c264-4406-a3a2-f5173bac6398" />
 
-*(Ghi chú: Bạn có thể tải ảnh lên thư mục dự án trên GitHub và cập nhật lại đường dẫn vào các thẻ `![...](...)` ở trên để hiển thị hình ảnh trực quan nhất).*
+ * Sản phẩm của bản thân:
+   *	Mẫu sản phẩm:
+ <img width="249" height="374" alt="image" src="https://github.com/user-attachments/assets/fefdd17f-26d7-4ae8-94f3-7cf67e30e893" />
+<img width="268" height="401" alt="image" src="https://github.com/user-attachments/assets/ff64a289-7b51-482b-b82f-33d322482028" />
+<img width="255" height="383" alt="image" src="https://github.com/user-attachments/assets/4802180e-a30f-492d-b34e-765d92a68b3a" />
+ *	Mẫu người:
+<img width="241" height="362" alt="image" src="https://github.com/user-attachments/assets/10c00db9-09a1-4d11-ac4f-1665ebc5a53c" />
+<img width="265" height="398" alt="image" src="https://github.com/user-attachments/assets/63c0be83-308a-45af-bc95-0ff2ab34b597" />
+<img width="267" height="400" alt="image" src="https://github.com/user-attachments/assets/21f4946f-6c46-485f-a57e-122addf58518" />
+
 
 ---
 
@@ -144,3 +159,4 @@ Tôi tin rằng mỗi trải nghiệm đều là cơ hội quý giá để phát
 
 ---
 *Cảm ơn bạn đã ghé thăm hồ sơ cá nhân của tôi! 💗*
+
