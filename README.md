@@ -36,9 +36,13 @@ Tôi luôn chủ động học hỏi và có tinh thần trách nhiệm cao tron
 ### 1. Nhân viên phục vụ Part-time
 * **Đơn vị:** Highlands Coffee
 * **Công việc đảm nhận:**
+
   * Tiếp nhận order, pha chế và hỗ trợ khách hàng trong quá trình sử dụng dịch vụ.
+
   * Phối hợp nhịp nhàng với đồng nghiệp để đảm bảo hoạt động phục vụ diễn ra thuận lợi.
+
   * Rèn luyện kỹ năng giao tiếp, xử lý tình huống phát sinh và tác phong làm việc chuyên nghiệp.
+
 * **Kỹ năng tích lũy:** `Giao tiếp` • `Chăm sóc khách hàng` • `Làm việc nhóm` • `Quản lý thời gian`
 
 ### 2. PG – Nhân viên giới thiệu sản phẩm
